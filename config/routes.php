@@ -1,0 +1,31 @@
+<?php
+declare(strict_types=1);
+
+return [
+    'GET /'                    => 'home.php',
+    'GET /login'               => 'login.php',
+    'POST /login'              => 'login.php',
+    'GET /register'            => 'register.php',
+    'POST /register'           => 'register.php',
+    'GET /logout'              => 'logout.php',
+    'GET /dashboard'           => 'dashboard.php',
+    'GET /buyproject'          => 'buyproject.php',
+    'POST /buyproject'         => 'buyproject.php',
+    'GET /buyproject/client'   => 'buyproject_client.php',
+    'GET /customer/bookings'   => 'customer/bookings.php',
+    'POST /customer/bookings'  => 'customer/bookings.php',
+    'GET /customer/purchases'  => 'customer/purchases.php',
+    'GET /admin/bookings'      => 'admin/bookings.php',
+    'POST /admin/bookings'     => 'admin/bookings.php',
+    'GET /admin/products'      => 'admin/products.php',
+    'POST /admin/products'     => 'admin/products.php',
+    'GET /admin/purchases'     => 'admin/purchases.php',
+    'POST /admin/purchases'    => 'admin/purchases.php',
+    'GET /admin/users'         => 'admin/users.php',
+    'POST /admin/users'        => 'admin/users.php',
+    'GET /admin/edit-product'  => 'admin/edit_product.php',
+    'POST /admin/edit-product' => 'admin/edit_product.php',
+    'GET /admin/edit-user'     => 'admin/edit_user.php',
+    'POST /admin/edit-user'    => 'admin/edit_user.php',
+    'GET /product'             => 'product_detail.php',
+];

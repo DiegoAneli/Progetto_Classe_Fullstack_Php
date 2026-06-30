@@ -1,0 +1,13 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Se il file/directory richiesto NON esiste, instrada a index.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+# Blocca accesso a file pericolosi
+<FilesMatch "\.(env|ini|log|sql|md|example\.php)$">
+    Require all denied
+</FilesMatch>

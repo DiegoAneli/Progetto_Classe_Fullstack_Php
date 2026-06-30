@@ -1,0 +1,3 @@
+# Blocca ogni accesso web a questa cartella.
+# Difesa in profondita': la cartella verra' spostata fuori dal document root in MOD3.
+Require all denied

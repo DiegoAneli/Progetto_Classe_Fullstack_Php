@@ -1,0 +1,9 @@
+/node_modules
+/config/config.php
+/_backup_pre_mod3
+
+/docs
+
+CLAUDE.md*
+
+.claude*

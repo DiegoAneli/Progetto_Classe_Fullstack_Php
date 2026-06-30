@@ -1,0 +1,40 @@
+----------------------------------SEED DI DATI FAKE-------------------------------------
+
+
+------------------------------"seeding -> popolare il db"-------------------------------
+
+INSERT INTO products (name, description, price) 
+VALUES ('PHP Starter Kit','A complete crud application for php', 29.00),
+		('Bootstrap Landing', 'A good frontend interface', 19.00),
+    ('Admin Dashboard', 'complete dashboard for beginners', 49.00);
+
+
+INSERT INTO bookings ( user_id, scheduled_date, scheduled_time, price_paid, notes, status)
+VALUES (1,'2026-02-24', '10:00', 29.00, 'tutto ok', 'pending');
+
+
+
+
+
+----------------------Comando mysql da cmd per push dello schema:
+
+PER WINDOWS
+
+//per cancellare il vecchio
+C:\xampp\mysql\bin\mysql -u root -e "DROP DATABASE mentoring_app;"
+
+//per fare il reseed, aprire il terminale, cmd
+incollare questo path
+
+[SPAZIO] C:\xampp\mysql\bin\mysql -u root < sql\schema.sql
+
+//diventa cosi' serve lo spazio davanti al path
+
+C:\xampp\htdocs\Layout_Website>     C:\xampp\mysql\bin\mysql -u root < sql\schema.sql
+  [PATH VS.PROGETTO]          [SPAZIO]
+
+
+PER MAC
+
+PER PUSHARE IL SEED SCHEMA.SQL DEL DB SU PHPMYADMIN SU CMD PER MAC!!!
+/Applications/XAMPP/xamppfiles/bin/mysql -u root -p < sql/schema.sql
